@@ -1,0 +1,6 @@
+{
+  "name": "nvim-config",
+  "scripts": {
+    "preinstall": "bash stylua"
+  }
+}
